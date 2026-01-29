@@ -1,0 +1,12 @@
+<svg id="ic_cart" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="25.031" height="22" viewBox="0 0 25.031 22">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_2780" data-name="Rectangle 2780" width="25.031" height="22" fill="#003668"/>
+    </clipPath>
+  </defs>
+  <g id="Group_2204" data-name="Group 2204" clip-path="url(#clip-path)">
+    <path id="Path_14489" data-name="Path 14489" d="M8.115,14.667H21.364a.731.731,0,0,0,.7-.532L25,3.868a.732.732,0,0,0-.7-.935H6.423L5.9.574A.733.733,0,0,0,5.182,0H.733a.733.733,0,0,0,0,1.467h3.86L7.242,13.383A2.2,2.2,0,0,0,8.115,17.6H21.364a.733.733,0,0,0,0-1.467H8.115a.733.733,0,0,1,0-1.467" fill="#003668"/>
+    <path id="Path_14490" data-name="Path 14490" d="M151,362.2a2.2,2.2,0,1,0,2.2-2.2,2.2,2.2,0,0,0-2.2,2.2" transform="translate(-143.618 -342.404)" fill="#003668"/>
+    <path id="Path_14491" data-name="Path 14491" d="M362,362.2a2.2,2.2,0,1,0,2.2-2.2,2.2,2.2,0,0,0-2.2,2.2" transform="translate(-344.306 -342.404)" fill="#003668"/>
+  </g>
+</svg>
